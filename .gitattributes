@@ -1,0 +1,12 @@
+* text=auto
+
+*.cs   text eol=crlf
+*.ps1  text eol=crlf
+*.txt  text eol=crlf
+*.md   text eol=lf
+*.manifest text eol=crlf
+
+*.exe  binary
+*.ico  binary
+*.mp4  binary
+*.zip  binary

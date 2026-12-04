@@ -1,0 +1,39 @@
+﻿Codex 开场动画
+==============
+
+这是一个 Windows 用的非官方 Codex 开场动画启动器。
+
+怎么打开
+--------
+1. 下载后请完整解压，不要只把 exe 单独拖出来。
+2. 如果下载的是发布压缩包：双击 CodexOpening.exe。
+   如果下载的是完整源码仓库：双击 launcher\CodexOpening.exe。
+3. 首次运行如果出现“Windows 已保护你的电脑”，点“更多信息 → 仍要运行”。
+4. 想固定到任务栏：右键程序 → 固定到任务栏。
+
+使用前提
+--------
+Windows 10 / 11，并且已经安装 Codex 桌面版。
+启动器本身不包含 Codex。
+
+播放规则
+--------
+1. Codex 完全没运行时：先播放开场动画，再从 Logo 中心进入真实界面。
+2. Codex 已经在后台时：只把窗口提到前面，不重复播放动画。
+3. 动画尺寸会自动跟随 Codex 窗口，不会全屏。
+
+文件说明（源码仓库）
+--------------------
+launcher\CodexOpening.exe    启动器（双击这个）
+launcher\codex-opening.mp4   开场动画本体
+launcher\codex.ico           图标
+启动器源码\                  源代码
+docs\preview.mp4             完整效果预览
+使用说明.txt                 本文件
+
+遇到问题
+--------
+程序日志位于：
+%LOCALAPPDATA%\CodexOpening\launcher.log
+
+本项目为非官方个人项目，与 OpenAI 官方无关联。
