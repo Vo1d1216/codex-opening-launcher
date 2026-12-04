@@ -4,6 +4,8 @@
 
 演示视频：[docs/preview.mp4](docs/preview.mp4)
 
+**直接下载发布版：** [CodexOpening-v1.0.0.zip](https://github.com/Vo1d1216/codex-opening-launcher/releases/download/v1.0.0/CodexOpening-v1.0.0.zip)
+
 > 这是一个个人项目，与 OpenAI 官方无关联。
 
 ## 功能
@@ -27,7 +29,7 @@
 
 如果仓库的 **Releases** 页面提供了 `CodexOpening-v1.0.0.zip`：
 
-1. 下载并完整解压
+1. [点击下载 CodexOpening-v1.0.0.zip](https://github.com/Vo1d1216/codex-opening-launcher/releases/download/v1.0.0/CodexOpening-v1.0.0.zip) 并完整解压
 2. 双击 `CodexOpening.exe`
 
 发布版压缩包已经包含程序、动画和图标，不需要安装 .NET SDK。
